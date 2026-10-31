@@ -1,4 +1,4 @@
-function brewermap_GUI_nodes()
+function brewermapGUI2()
 % Create a figure showing all ColorBrewer 2.0 colorschemes' defining nodes.
 %
 % View Cynthia Brewer's ColorBrewer 2.0 colorschemes/palettes in a figure:
@@ -9,14 +9,14 @@ function brewermap_GUI_nodes()
 %
 %%% Syntax %%%
 %
-%   brewermap_GUI_nodes()
+%   brewermapGUI2()
 %
 %% Dependencies %%
 %
 % * MATLAB R2008a or later.
 % * brewermap.m <www.mathworks.com/matlabcentral/fileexchange/45208>
 %
-% See also BREWERMAP BREWERMAP_GUI_VIEW PRESET_COLORMAP CUBEHELIX
+% See also BREWERMAP BREWERMAPGUI PRESET_COLORMAP CUBEHELIX
 % MAXDISTCOLOR COLORMAP COLORORDER COLORBAR RGBPLOT
 persistent cbh axh
 % Release | Feature
@@ -61,7 +61,7 @@ end
 drawnow()
 %
 end
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%brewermap_GUI_nodes
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%brewermapGUI2
 %
 % Copyright (c) 2014-2026 Stephen Cobeldick
 %

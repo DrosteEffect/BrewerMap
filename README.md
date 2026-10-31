@@ -67,20 +67,20 @@ Multiline plot in a loop:
 
 ### Bonus Functions ###
 
-BREWERMAP_GUI_NODES creates a figure which shows the nodes (defining colors) of all ColorBrewer colorschemes.
+BREWERMAPGUI2 creates a figure which shows the nodes (defining colors) of all ColorBrewer colorschemes.
 
-BREWERMAP_GUI_VIEW creates an interactive figure that allows selection of the colorscheme, and that contains two colorbars showing colors of the colormap and the grayscale equivalent.
+BREWERMAPGUI creates an interactive figure that allows selection of the colorscheme, and that contains two colorbars showing colors of the colormap and the grayscale equivalent.
 
-R2014b or later: BREWERMAP_GUI_VIEW can also update other axes' or figures' COLORMAP in real time, for example:
+R2014b or later: BREWERMAPGUI can also update other axes' or figures' COLORMAP in real time, for example:
 
     S = load('spine');
     image(S.X)
-    brewermap_GUI_view(gca) % default = colormap
+    brewermapGUI(gca) % default = colormap
 
-R2019b or later: BREWERMAP_GUI_VIEW can also update other axes's or figures' line COLORORDER in real time, for example:
+R2019b or later: BREWERMAPGUI can also update other axes's or figures' line COLORORDER in real time, for example:
 
     plot(rand(7,7))
-    brewermap_GUI_view(gca,[],true) % colororder
+    brewermapGUI(gca,[],true) % colororder
 
 PRESET_COLORMAP is a wrapper for any colormap function, storing the function and any parameter values for future calls.
 
